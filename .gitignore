@@ -1,0 +1,9 @@
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
